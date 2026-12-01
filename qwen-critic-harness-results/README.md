@@ -52,12 +52,9 @@ results/
   g77/
     timeline.md                 déroulé, causes, comparaison avec g76
     boxes.md                    les cases de chaque niveau, telles qu'écrites
-    frames.md                   ce que le critique 1, les attaquants et les réparateurs ont reçu
-    reports/                    rapports JSON finaux : conception, critique 1, attaquants 1 et 2
     causes_adversary1.json      les 4 causes de l'attaquant 1 et leur mécanisme
     causes_adversary2.json      les 2 causes de l'attaquant 2
-    repair_found_after_repair1.txt   ce que le réparateur 1 a signalé hors des causes
-    events.jsonl                événements du harness (UTC)
+    reports/                    rapports JSON finaux : conception, critique 1, attaquants 1 et 2
 
 ```
 
