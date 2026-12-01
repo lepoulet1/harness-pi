@@ -19,4 +19,4 @@ L'objectif est donc de valider systématiquement les paramètres du modèle par 
 
 J'ai donc repris avec une nouvelle implémentation sur pi. J'ai d'abord testé et validé tous les paramètres de base du modèle [voir socle validé](/Soclevalidé.pdf), puis mis en place un framework très basique et une loop worker/critique avec un contexte séparé. J'ai obtenu des résultats plutôt satisfaisants sur Terminal Bench 2.1, que j'utilisais jusque-là pour tous mes tests. Je suis ensuite passé à Terminal Bench 4.0 pour optimiser et construire la méthodologie de l'agent autour de tâches vraiment complexes pour le modèle lui-même.
 
-J'ai pas finis cette étape, donc j'ai pas vraimment envie de montrer quoi que ce soit sur ma construction, cependant le dossier pi j'ai mis des preuves de mon avancé sur le project.
+J'ai pas finis cette étape, donc j'ai pas vraimment envie de montrer quoi que ce soit sur ma construction, cependant le dossier pi j'ai mis des preuves de mon avancé sur le project [ici](qwen-critic-harness-results/).
