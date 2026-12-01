@@ -1,0 +1,1 @@
+[Reminder: HARD RULE: at most 20 lines of thinking, then a tool call. FORBIDDEN in thinking: code, tracing code by hand, arithmetic, derivations. Do them with a tool: write a file, run it, print the values.]

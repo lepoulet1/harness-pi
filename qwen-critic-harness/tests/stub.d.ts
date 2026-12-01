@@ -1,0 +1,4 @@
+declare module "@earendil-works/pi-coding-agent" {
+  export type ExtensionAPI = any;
+  export const createAgentSession: any; export const DefaultResourceLoader: any; export const SessionManager: any; export const SettingsManager: any;
+}

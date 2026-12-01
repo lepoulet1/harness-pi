@@ -1,0 +1,42 @@
+{
+  "providers": {
+    "qwen-local": {
+      "baseUrl": "http://localhost:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "***MASQUE***",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": true,
+        "requiresAssistantAfterToolResult": false
+      },
+      "models": [
+        {
+          "id": "Qwen3.8-27B-INT4-RedHat",
+          "reasoning": true,
+          "contextWindow": 200000,
+          "maxTokens": 32000,
+          "input": [
+            "text"
+          ],
+          "thinkingFormat": "qwen-chat-template",
+          "thinkingLevelMap": {
+            "off": "none",
+            "low": "low",
+            "medium": "medium",
+            "high": "xhigh"
+          },
+          "chatTemplateKwargs": {
+            "enable_thinking": {
+              "$var": "thinking.enabled"
+            }
+          },
+          "samplingParams": {
+            "temperature": 0.6,
+            "top_p": 0.95,
+            "top_k": 20
+          }
+        }
+      ]
+    }
+  }
+}
