@@ -58,9 +58,7 @@ results/
     causes_adversary2.json      les 2 causes de l'attaquant 2
     repair_found_after_repair1.txt   ce que le réparateur 1 a signalé hors des causes
     events.jsonl                événements du harness (UTC)
-docs/
-  LESSONS.md                    ce qu'on a appris sur la façon dont le modèle suit une consigne
-  CHANGELOG.md                  les versions du harness, g39 → g78
+
 ```
 
 ## Règles du projet
