@@ -28,7 +28,7 @@ Chaque revue termine par une **case** : sa conclusion à son niveau, en quelques
 
 Principe : un niveau plus bas part du principe que les niveaux du dessus ont raison. Il fait son travail, ou il rapporte une incohérence. Chaque revue cherche les angles morts de son propre niveau.
 
-→ [La chaîne des cases de la run g77](results/g77/boxes.md) et [ce que chaque niveau a reçu](results/g77/frames.md).
+→ [La chaîne des cases de la run g77](results/g77/boxes.md)
 
 ## Où on en est (30/11/2026)
 
