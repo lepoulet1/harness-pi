@@ -1,7 +1,6 @@
 # Déroulé de la run g77 (30/11/2026, heure de Paris)
 
-Run de reprise : le livrable de départ est celui de la run g76 (graine), et la chaîne démarre directement à la revue de conception. Les événements bruts du harness sont dans [events.jsonl](events.jsonl) (heures UTC).
-
+Run de reprise : le livrable de départ est celui de la run g76 (graine), et la chaîne démarre directement à la revue de conception. 
 | Heure | Étape | Durée | Résultat |
 |---|---|---|---|
 | 16h28 | Graine installée, passe 1 depuis la conception | — | — |
