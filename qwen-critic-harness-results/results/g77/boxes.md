@@ -7,7 +7,7 @@ Chaque revue termine son rapport par une « case » : sa conclusion, en quelques
 
 Le principe : un niveau plus bas part du principe que les niveaux au-dessus ont raison. Il fait son travail, ou il rapporte une incohérence ; s'il trouve un défaut causé par le cadre du dessus, il le dit dans sa case. Chaque revue cherche les angles morts de son propre niveau.
 
-Les cases ci-dessous sont copiées telles quelles des journaux (heure de Paris). Ce que chaque niveau a reçu est dans [frames.md](frames.md).
+Les cases ci-dessous sont copiées telles quelles des journaux (heure de Paris).
 
 ## Revue de conception — champ `construction` (16h33)
 
